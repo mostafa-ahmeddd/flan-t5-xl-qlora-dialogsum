@@ -1,0 +1,12 @@
+torch
+transformers
+peft
+accelerate
+bitsandbytes
+datasets
+evaluate
+rouge_score
+sentencepiece
+safetensors
+pandas
+numpy
