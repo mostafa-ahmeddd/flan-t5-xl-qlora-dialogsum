@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training checkpoints
+checkpoints/
+checkpoint-*/
+latest_training_checkpoint/
+current_adapter/
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Training outputs
+flan_t5_xl_samsum/
+flan_t5_xl_dialogsum/
+
+# System files
+.DS_Store
