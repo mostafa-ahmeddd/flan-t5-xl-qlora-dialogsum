@@ -87,7 +87,7 @@ The fine-tuned model achieved higher scores across all four ROUGE metrics on thi
 
 The following examples illustrate the difference between the original and fine-tuned models.
 
-### Example 2
+### Example 1
 
 **Dialogue**
 
@@ -110,7 +110,7 @@ The following examples illustrate the difference between the original and fine-t
 
 > #Person1# wants to send a package by first-class mail and get some stamps. #Person2# tells #Person1# where to get them.
 
-### Example 3
+### Example 2
 
 **Dialogue**
 
