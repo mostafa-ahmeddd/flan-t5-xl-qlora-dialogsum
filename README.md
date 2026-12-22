@@ -28,8 +28,8 @@ The project uses a subset of DialogSum:
 | Split | Examples used |
 |---|---:|
 | Training | 1,000 |
-| Validation | 250 |
-| Testing | 250 |
+| Validation | 300 |
+| Testing | 400 |
 
 Five instruction templates were used during training to introduce some prompt variation. A consistent summarization prompt was used during validation and testing.
 
@@ -53,7 +53,7 @@ Approximately **1.23% of the model parameters** were trainable.
 ### Training configuration
 
 - Epochs: 3
-- Learning rate: 2e-4
+- Learning rate: 1e-4
 - Per-device batch size: 1
 - Gradient accumulation steps: 8
 - Effective batch size: 8
@@ -72,10 +72,10 @@ ROUGE metrics were used to compare the generated summaries against the reference
 
 | Metric | Original Model | Fine-Tuned Model |
 |---|---:|---:|
-| ROUGE-1 | 0.2547 | 0.4620 |
-| ROUGE-2 | 0.0932 | 0.2070 |
-| ROUGE-L | 0.2191 | 0.3784 |
-| ROUGE-Lsum | 0.2192 | 0.3773 |
+| ROUGE-1 | 0.2627 | 0.4662 |
+| ROUGE-2 | 0.0977 | 0.2067 |
+| ROUGE-L | 0.2277 | 0.3844 |
+| ROUGE-Lsum | 0.2278 | 0.3838 |
 
 ![ROUGE comparison between the original and fine-tuned models](results/rouge_comparison.png)
 
